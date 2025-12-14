@@ -1,0 +1,32 @@
+# Ignore all Unity generated folders in any subproject
+*/[Ll]ibrary/
+*/[Tt]emp/
+*/[Oo]bj/
+*/[Bb]uild/
+*/[Bb]uilds/
+*/[Ll]ogs/
+*/[Mm]emoryCaptures/
+
+# VS/Mono auto-generated files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Crash reports
+sysinfo.txt
+
+# macOS junk files
+.DS_Store
+__MACOSX/
+._*
+
+# Large texture files
+*.tif
+*.tiff
+
